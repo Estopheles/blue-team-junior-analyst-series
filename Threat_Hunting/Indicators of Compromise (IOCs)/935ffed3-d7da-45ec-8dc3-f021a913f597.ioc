@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<ioc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" id="935ffed3-d7da-45ec-8dc3-f021a913f597" last-modified="2025-11-12T18:53:41" xmlns="http://schemas.mandiant.com/2010/ioc">
+  <short_description>*New Unsaved Indicator*</short_description>
+  <description>Esto solo es para parender sobre Threat Hunting </description>
+  <authored_by>Christhian Rodriguez</authored_by>
+  <authored_date>2025-11-12T18:31:13</authored_date>
+  <links />
+  <definition>
+    <Indicator operator="OR" id="9563b854-351a-4338-a0f4-554006a6f862">
+      <Indicator operator="OR" id="70e59d9c-0cce-4305-9915-d8f4828dbad6">
+        <IndicatorItem id="1798b46e-055b-4fa2-a615-50b1f8a810fe" condition="is">
+          <Context document="FileItem" search="FileItem/Sha1sum" type="mir" />
+          <Content type="string">1f221ebaee912b351ec703874f3a0aa8a019dfd9</Content>
+        </IndicatorItem>
+        <IndicatorItem id="357b20e3-a848-486b-9d09-54cc52e56ff6" condition="contains">
+          <Context document="FileItem" search="FileItem/FileName" type="mir" />
+          <Content type="string">1HIGHLY_MALICIOUS.txt</Content>
+        </IndicatorItem>
+        <IndicatorItem id="87ae1ca1-8269-4824-9ccf-926f63e6aa72" condition="is">
+          <Context document="FileItem" search="FileItem/SizeInBytes" type="mir" />
+          <Content type="int">86</Content>
+        </IndicatorItem>
+        <IndicatorItem id="56f19686-ca45-4b6b-8dc5-7ec05b516aee" condition="is">
+          <Context document="FileItem" search="FileItem/Md5sum" type="mir" />
+          <Content type="md5">cf49367f7c184ee0a9ec7bc8c1ba907f</Content>
+        </IndicatorItem>
+        <Indicator operator="AND" id="fad8ea0a-9843-4622-bf9c-f907da204ccb">
+          <IndicatorItem id="d221b0fe-69a8-4ed1-871d-ca3e70ce519d" condition="is">
+            <Context document="FileItem" search="FileItem/Sha1sum" type="mir" />
+            <Content type="string">90ffd2359008d82298821d16b21778c5c39aec36</Content>
+          </IndicatorItem>
+          <IndicatorItem id="da29f403-d20d-401e-a184-cbdd043a2b39" condition="is">
+            <Context document="FileItem" search="FileItem/SizeInBytes" type="mir" />
+            <Content type="int">13264</Content>
+          </IndicatorItem>
+          <IndicatorItem id="3d040694-bda4-45ab-818c-9dca64945229" condition="contains">
+            <Context document="FileItem" search="FileItem/FileName" type="mir" />
+            <Content type="string">2innocent.pdf</Content>
+          </IndicatorItem>
+          <IndicatorItem id="be15391d-adf5-4294-ae89-db34906b6c89" condition="is">
+            <Context document="FileItem" search="FileItem/Md5sum" type="mir" />
+            <Content type="md5">2942bfabb3d05332b66eb128e0842cff</Content>
+          </IndicatorItem>
+        </Indicator>
+        <Indicator operator="AND" id="663ea2d1-a9dc-4c8f-828e-63a81f1f6ed0">
+          <IndicatorItem id="18671351-ddcf-4ac3-aadd-a5142067d942" condition="is">
+            <Context document="FileItem" search="FileItem/Sha1sum" type="mir" />
+            <Content type="string">0ecd0e0a47d3a2a9e9a9c835994963f8f20ae191</Content>
+          </IndicatorItem>
+          <IndicatorItem id="b3a2b299-7c78-44d6-863e-1eccfd82de87" condition="contains">
+            <Context document="FileItem" search="FileItem/FileName" type="mir" />
+            <Content type="string">3136fe5f1e43d07e8b509bbf710f5f31</Content>
+          </IndicatorItem>
+          <IndicatorItem id="39d0d55a-e3f9-4115-8dc1-9e842dc082f4" condition="is">
+            <Context document="FileItem" search="FileItem/SizeInBytes" type="mir" />
+            <Content type="int">1066208</Content>
+          </IndicatorItem>
+          <IndicatorItem id="7e118c07-5b3b-4fde-a379-d88aff64eb49" condition="is">
+            <Context document="FileItem" search="FileItem/Md5sum" type="mir" />
+            <Content type="md5">3Stock-Image-PANIC.jpg</Content>
+          </IndicatorItem>
+        </Indicator>
+        <Indicator operator="AND" id="ac07f183-afde-419b-8b62-10fcc04e37c1">
+          <IndicatorItem id="e110e95d-1e66-4dcc-b007-e4baf93a260a" condition="is">
+            <Context document="FileItem" search="FileItem/Sha1sum" type="mir" />
+            <Content type="string">bc371bb75b9cbbec7819292bc3a380df913111be</Content>
+          </IndicatorItem>
+          <IndicatorItem id="6daf00b3-723a-4e3d-a11e-df48e8b5c42b" condition="is">
+            <Context document="FileItem" search="FileItem/Md5sum" type="mir" />
+            <Content type="md5">daa5ffbcc4f371070fb8b17e87b747e6</Content>
+          </IndicatorItem>
+          <IndicatorItem id="ff2d1548-1630-42f1-8bf9-fa2988b61b18" condition="is">
+            <Context document="FileItem" search="FileItem/SizeInBytes" type="mir" />
+            <Content type="int">43002</Content>
+          </IndicatorItem>
+          <IndicatorItem id="b72c50b4-4fdb-4636-9bc8-1f058086a86d" condition="contains">
+            <Context document="FileItem" search="FileItem/FileName" type="mir" />
+            <Content type="string">4sales report july 2019.pdf</Content>
+          </IndicatorItem>
+        </Indicator>
+      </Indicator>
+    </Indicator>
+  </definition>
+</ioc>

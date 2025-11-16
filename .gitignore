@@ -1,0 +1,44 @@
+# macOS system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# macOS archive utility files
+__MACOSX/
+
+# LibreOffice lock files
+.~lock.*
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+desktop.ini
+
+# Compressed files (if they are just archives and not needed)
+# *.zip
+# *.tar.gz
+# *.rar
+
+# Personal notes that shouldn't be shared
+personal_notes.txt
+notes.txt
